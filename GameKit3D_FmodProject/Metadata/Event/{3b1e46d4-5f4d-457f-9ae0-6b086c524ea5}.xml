@@ -271,13 +271,13 @@
 			<value>12</value>
 		</property>
 		<property name="frequencyA">
-			<value>20250.2168</value>
+			<value>21999.9902</value>
 		</property>
 		<property name="frequencyB">
 			<value>506.698517</value>
 		</property>
 		<property name="qualityA">
-			<value>0.44460237</value>
+			<value>0.697135448</value>
 		</property>
 		<property name="qualityB">
 			<value>4.04767036</value>

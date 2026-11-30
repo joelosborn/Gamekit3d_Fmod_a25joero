@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{7bb6ae42-6d5a-499d-a142-de58b0528c64}">
+		<property name="name">
+			<value>BossStage</value>
+		</property>
+		<relationship name="folder">
+			<destination>{ccd4a915-0f26-4d1d-9888-9b84724ec269}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{2b22b1a0-b7a9-4773-966a-06c147f150bf}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{2b22b1a0-b7a9-4773-966a-06c147f150bf}">
+		<property name="maximum">
+			<value>5</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<relationship name="modulators">
+			<destination>{67efd0d3-cb90-4b60-a5ad-c0e1b725f6bd}</destination>
+		</relationship>
+	</object>
+	<object class="SeekModulator" id="{67efd0d3-cb90-4b60-a5ad-c0e1b725f6bd}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>cursorPosition</value>
+		</property>
+		<property name="speedAscending">
+			<value>0.5</value>
+		</property>
+	</object>
+</objects>
