@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Workspace" id="{1853179f-d731-4a61-a0cd-50f6fa9062ab}">
 		<property name="builtBanksOutputDirectory">
-			<value>../../Documents/Dokument/Viktiga Dokument/Unity_3D-Gamekit_Student_2026/Assets/Plugins/FMOD/Banks/Desktop</value>
+			<value>../../Documents/Dokument/Viktiga Dokument/Unity_3D-Gamekit_Student_2026/Assets/Plugins/FMOD/Banks</value>
 		</property>
 		<relationship name="masterEventFolder">
 			<destination>{4bb40be6-5ec6-4890-938a-a4036c0784bd}</destination>
