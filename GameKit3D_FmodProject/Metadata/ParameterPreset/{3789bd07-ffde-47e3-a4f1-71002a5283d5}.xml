@@ -25,15 +25,15 @@
 			<value>false</value>
 		</property>
 		<relationship name="modulators">
-			<destination>{e0e33c25-0ff2-4df7-8167-3f68a70d1c1f}</destination>
+			<destination>{89d23696-0a29-4e46-85d1-caafd347201c}</destination>
 		</relationship>
 	</object>
-	<object class="SeekModulator" id="{e0e33c25-0ff2-4df7-8167-3f68a70d1c1f}">
+	<object class="SeekModulator" id="{89d23696-0a29-4e46-85d1-caafd347201c}">
 		<property name="nameOfPropertyBeingModulated">
 			<value>cursorPosition</value>
 		</property>
 		<property name="speedAscending">
-			<value>0.47999998927116394</value>
+			<value>0.44999998807907104</value>
 		</property>
 	</object>
 </objects>

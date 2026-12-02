@@ -31,6 +31,9 @@
 		<relationship name="timeline">
 			<destination>{02d18720-5287-43e3-b2bf-f24aa13533b5}</destination>
 		</relationship>
+		<relationship name="parameters">
+			<destination>{42d4d47c-330d-48fc-bd20-03bd9e660c3d}</destination>
+		</relationship>
 		<relationship name="banks">
 			<destination>{1c4de0b7-26d7-4514-b492-83e3d22879da}</destination>
 		</relationship>
@@ -59,6 +62,10 @@
 	<object class="EventAutomatableProperties" id="{56d62684-2911-4cb5-ae20-3b21399bd760}" />
 	<object class="MarkerTrack" id="{6c094376-0341-4e90-9843-00950feb27ea}" />
 	<object class="GroupTrack" id="{3c85028f-1b85-47a2-811a-dd06d81a9e8c}">
+		<relationship name="automationTracks">
+			<destination>{890dd85f-5620-4ee2-aefa-17385462bb56}</destination>
+			<destination>{340c64b0-1a2f-4dd6-979c-b78b0a765f49}</destination>
+		</relationship>
 		<relationship name="modules">
 			<destination>{5442366e-f22c-4723-a9f0-001273b69268}</destination>
 		</relationship>
@@ -69,6 +76,11 @@
 	<object class="Timeline" id="{02d18720-5287-43e3-b2bf-f24aa13533b5}">
 		<relationship name="modules">
 			<destination>{5442366e-f22c-4723-a9f0-001273b69268}</destination>
+		</relationship>
+	</object>
+	<object class="ParameterProxy" id="{42d4d47c-330d-48fc-bd20-03bd9e660c3d}">
+		<relationship name="preset">
+			<destination>{a49ccfa1-ff5a-47cc-9e80-c4250253da5f}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{41e1459c-1412-4ac1-a295-c239c0aca1f6}">
@@ -88,6 +100,16 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{133559db-b67b-41c1-800a-a734461c1b03}" />
+	<object class="AutomationTrack" id="{890dd85f-5620-4ee2-aefa-17385462bb56}">
+		<relationship name="automator">
+			<destination>{e2532b7a-1324-4f80-bdc2-b0ba01faf83c}</destination>
+		</relationship>
+	</object>
+	<object class="AutomationTrack" id="{340c64b0-1a2f-4dd6-979c-b78b0a765f49}">
+		<relationship name="automator">
+			<destination>{c60521e6-7da9-4c28-8d30-f89459e78117}</destination>
+		</relationship>
+	</object>
 	<object class="SingleSound" id="{5442366e-f22c-4723-a9f0-001273b69268}">
 		<property name="length">
 			<value>84.643401360544217</value>
@@ -97,9 +119,6 @@
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{2d5b0ee5-63a8-4304-89ca-8695884af3b2}">
-		<property name="volume">
-			<value>10</value>
-		</property>
 		<property name="name">
 			<value>Audio 1</value>
 		</property>
@@ -123,9 +142,99 @@
 	<object class="MixerBusEffectChain" id="{a25fd15c-3ac0-4f23-a69a-3a1afc620647}">
 		<relationship name="effects">
 			<destination>{9dacc7e8-361f-4bd6-ad86-b1f08965bce2}</destination>
+			<destination>{445c0c2a-8f47-44cc-8d75-bac6d5297e75}</destination>
+			<destination>{711ebd40-74e4-4b46-80ae-4debff7b9f68}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{df77db1a-c4b3-4d26-8a05-3aa057031ecd}" />
 	<object class="MixerBusFader" id="{fdb9cb1b-2478-4978-a25c-941b9bac67d5}" />
 	<object class="MixerBusFader" id="{9dacc7e8-361f-4bd6-ad86-b1f08965bce2}" />
+	<object class="FlangerEffect" id="{445c0c2a-8f47-44cc-8d75-bac6d5297e75}">
+		<relationship name="automators">
+			<destination>{e2532b7a-1324-4f80-bdc2-b0ba01faf83c}</destination>
+		</relationship>
+	</object>
+	<object class="ChorusEffect" id="{711ebd40-74e4-4b46-80ae-4debff7b9f68}">
+		<property name="rate">
+			<value>20</value>
+		</property>
+		<property name="depth">
+			<value>49.5</value>
+		</property>
+		<relationship name="automators">
+			<destination>{c60521e6-7da9-4c28-8d30-f89459e78117}</destination>
+		</relationship>
+	</object>
+	<object class="Automator" id="{e2532b7a-1324-4f80-bdc2-b0ba01faf83c}">
+		<property name="nameOfPropertyBeingAutomated">
+			<value>mix</value>
+		</property>
+		<relationship name="automationCurves">
+			<destination>{3e045eec-605f-47ab-aaf6-c2545796d7ce}</destination>
+		</relationship>
+	</object>
+	<object class="Automator" id="{c60521e6-7da9-4c28-8d30-f89459e78117}">
+		<property name="nameOfPropertyBeingAutomated">
+			<value>mix</value>
+		</property>
+		<relationship name="automationCurves">
+			<destination>{5de18499-a348-4357-ac17-b98dccfb38d9}</destination>
+		</relationship>
+	</object>
+	<object class="AutomationCurve" id="{3e045eec-605f-47ab-aaf6-c2545796d7ce}">
+		<relationship name="parameter">
+			<destination>{a49ccfa1-ff5a-47cc-9e80-c4250253da5f}</destination>
+		</relationship>
+		<relationship name="automationPoints">
+			<destination>{fabffd2a-071f-4879-bc38-82eca1943032}</destination>
+			<destination>{3ed29a6d-a1e9-439d-a0f6-07d727f0e93d}</destination>
+		</relationship>
+	</object>
+	<object class="AutomationCurve" id="{5de18499-a348-4357-ac17-b98dccfb38d9}">
+		<relationship name="parameter">
+			<destination>{a49ccfa1-ff5a-47cc-9e80-c4250253da5f}</destination>
+		</relationship>
+		<relationship name="automationPoints">
+			<destination>{aa6ac1db-f0c3-4b20-a4ae-0aac6e4ab4e9}</destination>
+			<destination>{cdfbd7a5-ccae-4f5c-a6e0-a33510ead1c6}</destination>
+		</relationship>
+	</object>
+	<object class="AutomationPoint" id="{fabffd2a-071f-4879-bc38-82eca1943032}">
+		<property name="position">
+			<value>0</value>
+		</property>
+		<property name="value">
+			<value>0</value>
+		</property>
+		<property name="curveShape">
+			<value>0.198091477</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{3ed29a6d-a1e9-439d-a0f6-07d727f0e93d}">
+		<property name="position">
+			<value>1.9890710382513661</value>
+		</property>
+		<property name="value">
+			<value>0</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{aa6ac1db-f0c3-4b20-a4ae-0aac6e4ab4e9}">
+		<property name="position">
+			<value>1.9945355191256831</value>
+		</property>
+		<property name="value">
+			<value>0</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{cdfbd7a5-ccae-4f5c-a6e0-a33510ead1c6}">
+		<property name="position">
+			<value>0.01912568306010929</value>
+		</property>
+		<property name="value">
+			<value>0</value>
+		</property>
+		<property name="curveShape">
+			<value>0.167149782</value>
+		</property>
+	</object>
 </objects>
