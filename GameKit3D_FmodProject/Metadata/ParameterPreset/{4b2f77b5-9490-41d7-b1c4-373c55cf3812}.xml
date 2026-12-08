@@ -12,8 +12,25 @@
 		</relationship>
 	</object>
 	<object class="GameParameter" id="{081be36a-50a6-4b4b-ad07-47b9288cba32}">
+		<property name="isGlobal">
+			<value>true</value>
+		</property>
 		<property name="initialValue">
 			<value>0</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+		<relationship name="modulators">
+			<destination>{7aca0113-28c5-45e8-bf4e-05f78271bc0b}</destination>
+		</relationship>
+	</object>
+	<object class="SeekModulator" id="{7aca0113-28c5-45e8-bf4e-05f78271bc0b}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>cursorPosition</value>
+		</property>
+		<property name="speedAscending">
+			<value>0.57999998331069946</value>
 		</property>
 	</object>
 </objects>
