@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="MixerGroup" id="{b8762730-5c22-4f4f-a07a-641977d6994b}">
 		<property name="name">
-			<value>ExploreGroup</value>
+			<value>Music</value>
 		</property>
 		<relationship name="effectChain">
 			<destination>{acd452fc-bedd-4b94-9fa0-f3c82deda748}</destination>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="Snapshot" id="{b6c00e72-dda6-48f3-b72d-1728bf6253e6}">
+		<property name="name">
+			<value>BossMusic</value>
+		</property>
+		<relationship name="mixer">
+			<destination>{348df5df-d744-40c3-9b19-e724b5512ebe}</destination>
+		</relationship>
+		<relationship name="automatableProperties">
+			<destination>{f11de60d-d5a2-47fa-a0a5-111d20b9bc73}</destination>
+		</relationship>
+		<relationship name="markerTracks">
+			<destination>{a3536d68-7e78-47d3-a444-f40c925bcf16}</destination>
+		</relationship>
+		<relationship name="timeline">
+			<destination>{1a819298-c206-49d7-b92e-6c9a07c7957b}</destination>
+		</relationship>
+		<relationship name="snapshotMasterTrack">
+			<destination>{d03d40a9-7e4f-40c5-a886-58ba820dbe73}</destination>
+		</relationship>
+		<relationship name="snapshotProperties">
+			<destination>{2725fcc3-f59f-4201-8dea-ff78d12bd0ae}</destination>
+		</relationship>
+		<relationship name="snapshotTracks">
+			<destination>{984e77bf-1df0-4225-8791-997a604636bb}</destination>
+		</relationship>
+	</object>
+	<object class="EventAutomatableProperties" id="{f11de60d-d5a2-47fa-a0a5-111d20b9bc73}" />
+	<object class="MarkerTrack" id="{a3536d68-7e78-47d3-a444-f40c925bcf16}" />
+	<object class="Timeline" id="{1a819298-c206-49d7-b92e-6c9a07c7957b}" />
+	<object class="SnapshotMasterTrack" id="{d03d40a9-7e4f-40c5-a886-58ba820dbe73}" />
+	<object class="SnapshotProperty" id="{2725fcc3-f59f-4201-8dea-ff78d12bd0ae}">
+		<property name="propertyName">
+			<value>volume</value>
+		</property>
+		<property name="value">
+			<value>-80</value>
+		</property>
+		<relationship name="automatableObject">
+			<destination>{b8762730-5c22-4f4f-a07a-641977d6994b}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotTrack" id="{984e77bf-1df0-4225-8791-997a604636bb}">
+		<relationship name="mixerStrip">
+			<destination>{b8762730-5c22-4f4f-a07a-641977d6994b}</destination>
+		</relationship>
+	</object>
+</objects>
